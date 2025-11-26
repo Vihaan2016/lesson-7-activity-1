@@ -1,0 +1,25 @@
+/*global CSS*/
+*{
+    font-size: 30px;
+    font-weight: 500;
+}
+/*external CSS*/
+h3{
+    color:chocolate;
+}
+/*element selector*/
+h4{
+    color: crimson;
+}
+/*class selector*/
+.myclass{
+    color: darkorchid;
+}
+/*id selector*/
+#myid{
+    color: lawngreen;
+}
+/*group selector*/
+h5,p{
+    color:salmon;
+}
